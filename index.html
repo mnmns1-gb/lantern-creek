@@ -8,18 +8,20 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Lantern Creek" />
-    <meta name="description" content="A quiet frontier homestead. Settle a river valley at your own pace." />
+    <meta name="description" content="Short, cozy jobs in a river meadow. Tap to gather, bake, and trade." />
     <title>Lantern Creek</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./index-B_3pbdE4.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-DptEy36H.css">
+    <link rel="preload" as="image" href="./meadow.jpg" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #243828; color: #f3e3be; }
+      body { font-family: Palatino, Georgia, serif; }
+      .boot { margin: 0; padding: calc(18px + env(safe-area-inset-top)) 16px; font-size: 1.6rem; }
+    </style>
+    <script type="module" crossorigin src="./index-DpZBp0IE.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-B6E-0Coi.css">
   <link rel="manifest" href="./manifest.json"></head>
   <body>
-    <div id="app">
-      <div id="game-root"></div>
-      <div id="overlay"></div>
-      <div id="ghost" hidden></div>
-    </div>
+    <div id="app"><p class="boot">Lantern Creek</p></div>
   </body>
 </html>
